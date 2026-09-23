@@ -1,0 +1,129 @@
+{
+  "version": "1.0.0",
+  "holeRadiusRatio": 0.248,
+  "overlaySize": 1024,
+  "photoInset": "25.2%",
+  "photoSize": "49.6%",
+  "frames": [
+    {
+      "id": "af-iron-circle",
+      "packId": "iron_circle",
+      "unlockLevel": 5,
+      "rarity": "common",
+      "nameKo": "아이언 서클",
+      "nameEn": "Iron Circle",
+      "file": "overlays/01_iron_circle.png",
+      "thumb": "thumbs/01_iron_circle.jpg",
+      "accent": "#8a8f98",
+      "glow": "rgba(160,170,185,0.35)"
+    },
+    {
+      "id": "af-bronze-aura",
+      "packId": "bronze_aura",
+      "unlockLevel": 15,
+      "rarity": "common",
+      "nameKo": "브론즈 오라",
+      "nameEn": "Bronze Aura",
+      "file": "overlays/02_bronze_aura.png",
+      "thumb": "thumbs/02_bronze_aura.jpg",
+      "accent": "#c4843a",
+      "glow": "rgba(230,140,50,0.45)"
+    },
+    {
+      "id": "af-silver-wing",
+      "packId": "silver_wing",
+      "unlockLevel": 25,
+      "rarity": "uncommon",
+      "nameKo": "실버 윙",
+      "nameEn": "Silver Wing",
+      "file": "overlays/03_silver_wing.png",
+      "thumb": "thumbs/03_silver_wing.jpg",
+      "accent": "#c9d4e4",
+      "glow": "rgba(180,210,255,0.5)"
+    },
+    {
+      "id": "af-rose-veil",
+      "packId": "rose_veil",
+      "unlockLevel": 35,
+      "rarity": "uncommon",
+      "nameKo": "로즈 베일",
+      "nameEn": "Rose Veil",
+      "file": "overlays/04_rose_veil.png",
+      "thumb": "thumbs/04_rose_veil.jpg",
+      "accent": "#e8a0b4",
+      "glow": "rgba(255,150,180,0.45)"
+    },
+    {
+      "id": "af-gold-halo",
+      "packId": "gold_halo",
+      "unlockLevel": 45,
+      "rarity": "rare",
+      "nameKo": "골드 헤일로",
+      "nameEn": "Gold Halo",
+      "file": "overlays/05_gold_halo.png",
+      "thumb": "thumbs/05_gold_halo.jpg",
+      "accent": "#f0c14b",
+      "glow": "rgba(255,200,60,0.55)"
+    },
+    {
+      "id": "af-sapphire-tide",
+      "packId": "sapphire_tide",
+      "unlockLevel": 55,
+      "rarity": "rare",
+      "nameKo": "사파이어 타이드",
+      "nameEn": "Sapphire Tide",
+      "file": "overlays/06_sapphire_tide.png",
+      "thumb": "thumbs/06_sapphire_tide.jpg",
+      "accent": "#3ec4ff",
+      "glow": "rgba(40,200,255,0.55)"
+    },
+    {
+      "id": "af-phoenix-flare",
+      "packId": "phoenix_flare",
+      "unlockLevel": 65,
+      "rarity": "epic",
+      "nameKo": "피닉스 플레어",
+      "nameEn": "Phoenix Flare",
+      "file": "overlays/07_phoenix_flare.png",
+      "thumb": "thumbs/07_phoenix_flare.jpg",
+      "accent": "#ff6a1a",
+      "glow": "rgba(255,90,20,0.6)"
+    },
+    {
+      "id": "af-nightshade",
+      "packId": "nightshade",
+      "unlockLevel": 75,
+      "rarity": "epic",
+      "nameKo": "나이트셰이드",
+      "nameEn": "Nightshade",
+      "file": "overlays/08_nightshade.png",
+      "thumb": "thumbs/08_nightshade.jpg",
+      "accent": "#b24dff",
+      "glow": "rgba(170,60,255,0.55)"
+    },
+    {
+      "id": "af-galaxy-lord",
+      "packId": "galaxy_lord",
+      "unlockLevel": 85,
+      "rarity": "legendary",
+      "nameKo": "갤럭시 로드",
+      "nameEn": "Galaxy Lord",
+      "file": "overlays/09_galaxy_lord.png",
+      "thumb": "thumbs/09_galaxy_lord.jpg",
+      "accent": "#c56bff",
+      "glow": "rgba(120,80,255,0.65)"
+    },
+    {
+      "id": "af-divine-emperor",
+      "packId": "divine_emperor",
+      "unlockLevel": 95,
+      "rarity": "mythic",
+      "nameKo": "디바인 엠페러",
+      "nameEn": "Divine Emperor",
+      "file": "overlays/10_divine_emperor.png",
+      "thumb": "thumbs/10_divine_emperor.jpg",
+      "accent": "#ffe27a",
+      "glow": "rgba(255,220,120,0.7)"
+    }
+  ]
+}
